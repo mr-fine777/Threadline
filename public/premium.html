@@ -133,12 +133,78 @@
 <div class="performer">
 <div id="terms-privacy" class="article-card">
 <header class="premium-hero">
-  <p class="premium-eyebrow">THREADLINE MEMBERSHIP</p>
+  <p class="premium-eyebrow" id="premium-sale-name">THREADLINE MEMBERSHIP</p>
   <h1>Make more of the catalog.</h1>
-  <p class="premium-lede">A little more freedom for the way you create, collect, and work with Roblox catalog items.</p>
-  <div class="premium-price"><strong>7 days free</strong><span>then $3.99 / month</span></div>
-  <a href="https://whop.com/checkout/plan_8Q8mj88lIJkjR/?session=chs_MpvsTQCEUUNZh0" class="btn premium-cta">Start your free week <span aria-hidden="true">→</span></a>
+  <p class="premium-lede" id="premium-sale-lede">A little more freedom for the way you create, collect, and work with Roblox catalog items.</p>
+  <div class="premium-price"><strong>30 days free</strong><span>then $3.99 / month</span></div>
+  <a href="https://buy.stripe.com/bJe9AVgoFeoAfaG1PqdZ601" class="btn premium-cta">Start your free month <span aria-hidden="true">→</span></a>
 </header>
+<script>
+(function () {
+  const monthlyPromotions = [
+    {
+      sale: "New Year's Special",
+      greeting: "Happy New Years everyone!"
+    },
+    {
+      sale: "Valentine's Day Special",
+      greeting: "Happy Valentine's Day!"
+    },
+    {
+      sale: "St. Patrick's Day Special",
+      greeting: "Happy Saint Patrick's Day!"
+    },
+    {
+      sale: "Easter Special",
+      greeting: "Happy Easter everyone!"
+    },
+    {
+      sale: "Mother's Day Special",
+      greeting: "Happy Mother's Day!"
+    },
+    {
+      sale: "Father's Day Special",
+      greeting: "Happy Father's Day!"
+    },
+    {
+      sale: "Summer Special",
+      greeting: "Hope you're having a great Summer!"
+    },
+    {
+      sale: "Threadline's Birthday Special",
+      greeting: "Happy Birthday Threadline!"
+    },
+    {
+      sale: "Back to School Special",
+      greeting: "It's time for School!"
+    },
+    {
+      sale: "Halloween Special",
+      greeting: "Happy Halloween!"
+    },
+    {
+      sale: "Cyber Monday Special",
+      greeting: "It's time for Cyber Monday!"
+    },
+    {
+      sale: "Christmas Special",
+      greeting: "Merry Christmas everyone!"
+    }
+  ];
+
+  const monthIndex = new Date(Date.now()).getUTCMonth();
+  const promotion = monthlyPromotions[monthIndex];
+  const saleName = document.getElementById("premium-sale-name");
+  const saleLede = document.getElementById("premium-sale-lede");
+
+  if (saleName) {
+    saleName.textContent = promotion.sale;
+  }
+  if (saleLede) {
+    saleLede.textContent = promotion.greeting + " To celebrate, we're offering 30 days of Threadline absolutely free! Enjoy more freedom to create, collect, and work with Roblox catalog items.";
+  }
+})();
+</script>
 <article class="legal">
     <section id="terms">
         <p class="premium-intro">Premium adds more ways to work with Roblox catalog items: personalize classic clothing templates, download a whole community store page as a ZIP, export supported 3D catalog items as GLB files, and save compatible templates without the Threadline watermark.</p>
@@ -164,7 +230,7 @@
       </section>
 </article>
 <div class="buy-button premium-bottom-cta">
-<a href="https://buy.stripe.com/bJe6oHfYh0tCcnuaPr73G01" class="btn">Start your free week <span aria-hidden="true">→</span></a>
+<a href="https://buy.stripe.com/bJe6oHfYh0tCcnuaPr73G01" class="btn">Start your free month <span aria-hidden="true">→</span></a>
 </div>
 </div>
 </div>

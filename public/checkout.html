@@ -167,30 +167,6 @@
     <h1>Upgrade to Threadline Premium</h1>
     <p>Did you land on this page without purchasing? <a href="https://rbxthread.app/premium">Discover everything included with Threadline Premium</a>.</p>
   </section>
-<div id="paypal-button-container-P-81320575YT5805056NMHCY6Y"></div>
-<script src="https://www.paypal.com/sdk/js?client-id=BAAY_RxO43qx-BdFrGQauzkqy9iKLc_Q0HWYr7HmBVXUj3jtfOy6uFz6LMW2riGfnoWn1aOO5OC3rbs-Ig&vault=true&intent=subscription" data-sdk-integration-source="button-factory"></script>
-<script>
-  paypal.Buttons({
-      style: {
-          shape: 'pill',
-          color: 'white',
-          layout: 'horizontal',
-          label: 'subscribe'
-      },
-      createSubscription: function(data, actions) {
-        return actions.subscription.create({
-          /* Creates the subscription */
-          plan_id: 'P-81320575YT5805056NMHCY6Y'
-        });
-      },
-      onApprove: function(data, actions) {
-        document.getElementById('checkout-offer').hidden = true;
-        document.getElementById('paypal-button-container-P-81320575YT5805056NMHCY6Y').hidden = true;
-        document.getElementById('purchase-status').hidden = false;
-        document.getElementById('purchase-status').scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-  }).render('#paypal-button-container-P-81320575YT5805056NMHCY6Y'); // Renders the PayPal button
-</script>
 </div>
 </div>
 <div class="bottom-flex">

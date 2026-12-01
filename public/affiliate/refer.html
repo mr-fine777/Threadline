@@ -10,19 +10,28 @@
   <script>
     (function () {
       const params = new URLSearchParams(window.location.search);
-      const affiliate = (params.has("affiliate")
+      const requestedAffiliate = (params.has("affiliate")
         ? params.get("affiliate")
         : params.keys().next().value || "").trim();
 
-      if (!affiliate) {
+      if (!requestedAffiliate) {
         document.querySelector("p").textContent = "A referral ID is required.";
         return;
       }
 
+      let affiliate;
       try {
-        localStorage.setItem("affiliate", affiliate);
+        const savedAffiliate = localStorage.getItem("affiliate");
+        if (savedAffiliate) {
+          affiliate = savedAffiliate;
+        } else {
+          localStorage.setItem("affiliate", requestedAffiliate);
+          affiliate = requestedAffiliate;
+        }
       } catch (error) {
-        console.error("Could not save the Threadline affiliate ID.", error);
+        console.error("Could not check or save the Threadline affiliate ID.", error);
+        document.querySelector("p").textContent = "Unable to check or save your affiliate ID in this browser.";
+        return;
       }
 
       const isFirefox = /firefox/i.test(navigator.userAgent);

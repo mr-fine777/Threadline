@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+
+<!-- Google tag (gtag.js) -->
+
+<style>
+
+.space-between {
+    margin-top: 200px !important;
+}
+
+.registry-space {
+	text-align: center;
+	justify-content: center;
+    height: 100%;
+    width: 100%;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+.contact-form { max-width: 680px; margin: 26px auto 0; text-align: left; }
+.contact-form label { display: block; margin: 18px 0 7px; color: var(--plum, #382b43); font-size: 14px; font-weight: 650; }
+.contact-form input, .contact-form textarea { display: block; width: 100%; padding: 12px 14px; box-sizing: border-box; border: 1px solid var(--line, #e6ded2); border-radius: 8px; background: var(--surface, #fffdfa); color: var(--ink, #29232e); font: inherit; transition: border-color .18s ease, box-shadow .18s ease; }
+.contact-form input:focus, .contact-form textarea:focus { border-color: var(--plum, #382b43); outline: 3px solid rgba(56,43,67,.12); }
+.contact-form textarea { min-height: 170px; resize: vertical; }
+.contact-form button { display: inline-flex; align-items: center; justify-content: center; margin-top: 20px; padding: 11px 22px; border: 1px solid var(--plum, #382b43); border-radius: 9px; background: var(--plum, #382b43); box-shadow: none; color: #fffaf1; font: inherit; font-size: 15px; font-weight: 650; cursor: pointer; transition: background .18s ease, transform .18s ease; }
+.contact-form button:hover { background: var(--plum-soft, #493653); transform: translateY(-1px); }
+.contact-form button:disabled { opacity: .65; cursor: wait; transform: none; }
+#contact-status { min-height: 1.5em; color: var(--muted, #716a75); }
+
+</style>
+
+
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+	<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become an Affiliate | Threadline</title>
+<meta name="description" content="Apply to become a Threadline affiliate and share your audience and traffic sources.">
+    <link rel="icon" href="img/iconic.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="cookie-consent.css">
+</head>
+
+<body data-ga-id="G-DGE8CB8TE3">
+<div class="container">
+  <div class="logo">
+    <a href="index.html">
+      <img src="img/img.png" alt="Threadline" style="max-height: 75px; user-select: none;">
+    </a>
+  </div>
+        <div class="header-dropdown">
+            <button id="menuToggle" class="btn dropdown-toggle" aria-expanded="false" aria-controls="subheaderMenu">☰</button>
+        </div>
+</div>
+<!-- Subheader menu: full-width block under the header with a 4x2 table (4 columns × 2 rows) -->
+<div id="subheaderMenu" class="subheader-menu" role="navigation" aria-label="Subheader menu" aria-hidden="true">
+    <table class="menu-table" role="presentation">
+        <tbody>
+            <tr>
+                <td>
+                    <div class="menu-title">Download</div>
+                    <div class="menu-placeholder">
+                        <a class="menu-link" href="https://addons.mozilla.org/en-US/firefox/addon/threadline/">Firefox</a>
+                        <a class="menu-link" href="https://chromewebstore.google.com/detail/threadline/jaepjofibedopopohhifnaohihambnco">Chrome</a>
+                    </div>
+                </td>
+                <td>
+                    <div class="menu-title">Tools</div>
+                    <div class="menu-placeholder">
+                        <a class="menu-link" href="index.html">Download Classic Clothing</a>
+                        <a class="menu-link" href="avatar-corrector.html">Avatar Corrector</a>
+                        <a class="menu-link" href="premium.html">Get Premium</a>
+                        <a class="menu-link" href="https://www.rbxthread.app/premium">Download UGC</a>
+                    </div>
+                </td>
+                <td>
+                    <div class="menu-title">About</div>
+                    <div class="menu-placeholder">
+                        <a class="menu-link" href="index.html#about">About Threadline</a>
+                        <a class="menu-link" href="blog.html">Blog</a>
+                        <a class="menu-link" href="changelog.html">Changelog</a>
+                    </div>
+                </td>
+                <td>
+                    <div class="menu-title">Legal</div>
+                    <div class="menu-placeholder">
+                        <a class="menu-link" href="tos.html#privacy">Privacy</a>
+                        <a class="menu-link" href="tos.html#terms">Terms</a>
+                        <a class="menu-link" href="contact.html">Contact</a>
+                        <a class="menu-link" href="ad-safety.html">Ad Safety</a>
+                    </div>
+                </td>
+            </tr>
+
+      <tr>
+        <td>
+          <!-- Reserved: add more Download-related items here -->
+        </td>
+        <td>
+          <!-- Reserved: add more Tools-related items here -->
+        </td>
+        <td>
+          <!-- Reserved: add more About-related items here -->
+        </td>
+        <td>
+          <!-- Reserved: add more Legal-related items here -->
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+<script>
+(function(){
+    const toggle = document.getElementById('menuToggle');
+    const menu = document.getElementById('subheaderMenu');
+    if (!toggle || !menu) return;
+    function setOpen(open) {
+        const show = !!open;
+        menu.classList.toggle('open', show);
+        toggle.setAttribute('aria-expanded', show);
+        menu.setAttribute('aria-hidden', !show);
+    }
+    // sync initial state (menu is hidden by default unless `.open` is present)
+    setOpen(menu.classList.contains('open'));
+    toggle.addEventListener('click', function(e){
+        e.stopPropagation();
+        setOpen(!menu.classList.contains('open'));
+    });
+    document.addEventListener('click', function(e){
+        if (!menu.contains(e.target) && e.target !== toggle) setOpen(false);
+    });
+    document.addEventListener('keydown', function(e){
+        if (e.key === 'Escape') setOpen(false);
+    });
+})();
+</script>
+<div class="space-between">
+</div>
+
+<div id="terms-privacy" class="article-card">
+    <h1 id="about">Become an affiliate</h1>
+    <article class="login-session-registry">
+    <div class="registry-space">
+        <p>Tell us about your audience and how you would promote Threadline. We’ll review your application and get back to you by email.</p>
+        <form class="contact-form" id="contact-form">
+            <label for="contact-email">Email <span aria-hidden="true">*</span></label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+
+            <label for="affiliate-id">What would you like your unique affiliate ID to be? <span aria-hidden="true">*</span></label>
+            <input id="affiliate-id" name="affiliateId" type="text" maxlength="120" autocomplete="off" required>
+
+            <label for="contact-audience">How many followers, subscribers, or daily active users do you reach? <span aria-hidden="true">*</span></label>
+            <input id="contact-audience" name="audience" type="text" maxlength="160" required>
+
+            <label for="traffic-url">What is the URL to your primary social media profile or other traffic source? <span aria-hidden="true">*</span></label>
+            <input id="traffic-url" name="trafficUrl" type="url" maxlength="2048" placeholder="https://" required>
+
+            <label for="contact-message">Describe your traffic source <span aria-hidden="true">*</span></label>
+            <p style="margin: 0 0 8px; color: var(--muted, #716a75); font-size: 13px;">Tell us about the content you create, who it reaches, and how you plan to promote Threadline.</p>
+            <textarea id="contact-message" name="description" maxlength="4000" required></textarea>
+
+            <button type="submit">Submit application</button>
+            <p id="contact-status" role="status" aria-live="polite"></p>
+        </form>
+        <script>
+        (function () {
+            const form = document.getElementById('contact-form');
+            const status = document.getElementById('contact-status');
+            function populateAccessCode() {
+                const hashParams = new URLSearchParams(window.location.hash.slice(1));
+                const queryParams = new URLSearchParams(window.location.search);
+                const accessCode = hashParams.get('accessCode') || queryParams.get('accessCode');
+                if (accessCode) {
+                    document.getElementById('affiliate-id').value = accessCode;
+                }
+
+                if (hashParams.has('accessCode')) {
+                    hashParams.delete('accessCode');
+                    const remainingHash = hashParams.toString();
+                    history.replaceState(null, '', window.location.pathname + window.location.search + (remainingHash ? '#' + remainingHash : ''));
+                }
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', populateAccessCode, { once: true });
+            } else {
+                populateAccessCode();
+            }
+
+            const storageKey = 'threadlineAffiliateLastSent';
+            const limitMs = 24 * 60 * 60 * 1000;
+
+            form.addEventListener('submit', async function (event) {
+                event.preventDefault();
+                if (!form.reportValidity()) return;
+
+                const lastSent = Number(localStorage.getItem(storageKey) || 0);
+                if (lastSent && Date.now() - lastSent < limitMs) {
+                    status.textContent = 'You recently submitted an affiliate application. Please wait before submitting another.';
+                    return;
+                }
+
+                const submitButton = form.querySelector('button[type="submit"]');
+                submitButton.disabled = true;
+                status.textContent = 'Sending…';
+                const fields = new FormData(form);
+                try {
+                    const response = await fetch('/api/contact', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                        credentials: 'same-origin',
+                        body: JSON.stringify(Object.fromEntries(fields))
+                    });
+                    const result = await response.json().catch(function () { return {}; });
+                    if (!response.ok) throw new Error(result.error || 'Your message could not be sent. Please try again later.');
+                    localStorage.setItem(storageKey, String(Date.now()));
+                    form.reset();
+                    status.textContent = 'Thank you. We’ll review your application and get back to you by email.';
+                } catch (error) {
+                    status.textContent = error.message || 'Your message could not be sent. Please try again later.';
+                } finally {
+                    submitButton.disabled = false;
+                }
+            });
+        })();
+        </script>
+    </div>
+    </article>
+</div>
+<div class="bottom-flex">
+</div>
+
+<footer class="footer-main">
+  <div class="footer-holster">
+    <div class="footer-left">
+      <a href="index.html">
+        <img src="img/img.png" alt="Threadline" style="max-height: 60px; user-select: none;">
+      </a>
+        <p id="rights">© 2026 Threadline. All rights reserved.</p>
+    </div>
+    <div class="footer-right">
+      <a class="footer-link" href="index.html#about">About</a>
+      <a class="footer-link" href="blog.html">Blog</a>
+      <a class="footer-link" href="changelog.html">Changelog</a>
+      <a class="footer-link" href="https://www.instagram.com/rbx.threadline/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a class="footer-link" href="tos.html#terms">Terms</a>
+      <a class="footer-link" href="contact.html">Contact</a>
+      <a class="footer-link" href="ad-safety.html">Ad Safety</a>
+    </div>
+  </div>
+</div>
+</footer>
+<script src="cookie-consent.js" defer></script>
+</body>
+</html>

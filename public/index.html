@@ -407,7 +407,7 @@
   <h1>Make more of the catalog.</h1>
   <p class="premium-lede">A little more freedom for the way you create, collect, and work with Roblox catalog items.</p>
   <div class="premium-price"><strong>30 days free</strong><span>then $3.99 / month</span></div>
-  <a href="https://whop.com/checkout/plan_8Q8mj88lIJkjR/?session=chs_MpvsTQCEUUNZh0" class="btn premium-cta">Start your free month<span aria-hidden="true">→</span></a>
+  <a href="https://buy.stripe.com/bJe9AVgoFeoAfaG1PqdZ601" class="btn premium-cta">Start your free month<span aria-hidden="true">→</span></a>
 </header>
 <article class="legal">
     <section id="terms">
@@ -719,5 +719,29 @@ document.addEventListener('DOMContentLoaded', function() {
     </div>
   </div>
 </div>
+<script>
+(function () {
+  const affiliateCheckoutUrl = "https://whop.com/checkout/plan_8Q8mj88lIJkjR/";
+
+  document.querySelectorAll('a[href^="https://buy.stripe.com/"]').forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      let affiliate;
+      try {
+        affiliate = localStorage.getItem("affiliate");
+      } catch (error) {
+        console.error("Could not read the Threadline affiliate ID.", error);
+        return;
+      }
+
+      if (!affiliate) return;
+
+      event.preventDefault();
+      const checkout = new URL(affiliateCheckoutUrl);
+      checkout.searchParams.set("a", affiliate);
+      window.location.assign(checkout.href);
+    });
+  });
+})();
+</script>
 </body>
 </html>

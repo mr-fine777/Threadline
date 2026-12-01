@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Threadline affiliate status</title>
+</head>
+<body>
+  <p id="affiliate-status" role="status">Checking affiliate status...</p>
+  <script>
+    (function () {
+      const status = document.getElementById("affiliate-status");
+
+      try {
+        const affiliate = localStorage.getItem("affiliate");
+        status.textContent = affiliate
+          ? "Affiliate ID saved: " + affiliate
+          : "No affiliate ID is saved in this browser.";
+      } catch (error) {
+        status.textContent = "Affiliate status is unavailable in this browser.";
+        console.error("Could not read the Threadline affiliate ID.", error);
+      }
+    })();
+  </script>
+</body>
+</html>

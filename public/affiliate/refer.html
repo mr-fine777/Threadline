@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Threadline referral</title>
+</head>
+<body>
+  <p>Redirecting to Threadline...</p>
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const affiliate = (params.has("affiliate")
+        ? params.get("affiliate")
+        : params.keys().next().value || "").trim();
+
+      if (!affiliate) {
+        document.querySelector("p").textContent = "A referral ID is required.";
+        return;
+      }
+
+      try {
+        localStorage.setItem("affiliate", affiliate);
+      } catch (error) {
+        console.error("Could not save the Threadline affiliate ID.", error);
+      }
+
+      const isFirefox = /firefox/i.test(navigator.userAgent);
+      const destination = isFirefox
+        ? new URL("https://addons.mozilla.org/en-US/firefox/addon/threadline/")
+        : new URL("https://chromewebstore.google.com/detail/threadline/jaepjofibedopopohhifnaohihambnco?hl=en");
+      destination.searchParams.set("utm_source", affiliate);
+      window.location.replace(destination.href);
+    })();
+  </script>
+</body>
+</html>

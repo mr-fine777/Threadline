@@ -77,7 +77,7 @@
 
 /* width */
 ::-webkit-scrollbar {
-  width: 10px;
+  width: 0px;
 }
 
 /* Track */
@@ -88,7 +88,7 @@
 /* Handle */
 ::-webkit-scrollbar-thumb {
   background: #f4ce6e; 
-  border: 2px solid #431d58
+  border: 0px solid #431d58
 }
 
 /* Handle on hover */

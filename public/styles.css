@@ -75,9 +75,16 @@
 	box-sizing: border-box;
 }
 
+* {
+  overflow: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
 /* width */
 ::-webkit-scrollbar {
   width: 0px;
+  display: none;                  /* Chrome, Safari, and modern Edge */
 }
 
 /* Track */

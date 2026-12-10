@@ -216,6 +216,13 @@
                     const result = await response.json().catch(function () { return {}; });
                     if (!response.ok) throw new Error(result.error || 'Your message could not be sent. Please try again later.');
                     localStorage.setItem(storageKey, String(Date.now()));
+                    // Tell Whop an affiliate application was accepted (only after /api/contact succeeded)
+                    if (window.whop) {
+                        whop.track('submit_application', {
+                            event_id: result.id ? String(result.id) : undefined,
+                            email: fields.get('email')
+                        });
+                    }
                     form.reset();
                     status.textContent = 'Thank you. We’ll review your application and get back to you by email.';
                 } catch (error) {
